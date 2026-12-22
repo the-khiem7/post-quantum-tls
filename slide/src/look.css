@@ -1,0 +1,93 @@
+/* Look B, Ledger. SHARED FILE: frozen after the restyle step R1. A slide's own rules go in slide/src/NN/style.css,
+   every selector starting with its id (#s05 ...). Palette: white page, slate card, ONE blue accent that colours chrome only.
+   Data colours: --classical = classical crypto, --pq = post-quantum, hybrid = classical|pq split, --attacker = quantum attacker.
+   Class names fcaj-* beside pq-* are hooks that the shared audits in engine/skill look for; they carry no style. */
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: block; src: url("assets/fonts/inter-latin-wght-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: block; src: url("assets/fonts/inter-latin-ext-wght-normal.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+:root {
+  /* Look B palette */
+  --bg: #FFFFFF; --surface: #F1F5F9; --ink: #0F172A; --muted: #475569; --accent: #1D4ED8; --grid: #CBD5E1;
+  --classical: #C2380A; --pq: #1D6B72; --attacker: #AA0CDF;
+  --classical-soft: #EFECED; --pq-soft: #E6EEF2; --attacker-soft: #EDE9F8;
+  --hybrid: linear-gradient(90deg, #C2380A 0 50%, #1D6B72 50% 100%);
+  --on-fill: #FFFFFF;                 /* text on a solid classical, post-quantum, attacker or hybrid fill */
+  --iso-side: #CBD5E1;                /* iso kit side tone */
+  --band: #0F172A; --on-dark: #A5C0FF;                      /* opener band: ink with a light blue number (9.6:1) */
+  --slate-200: #E2E8F0; --slate-400: #94A3B8; --slate-500: #64748B; --slate-700: #334155;
+  --font: "Inter", Arial, sans-serif;
+  --pad-x: 96px;
+}
+html, body { margin: 0; padding: 0; background: var(--bg); }
+body { width: 1920px; height: 1080px; position: relative; overflow: hidden; }
+.clip { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+
+/* ---- slide frame (round 3): section bar or band at the top, statement title, body. No footer: the body ends at y 1032.
+   build.mjs (engine/deck/frame.mjs) writes every position inline from slide/src/layouts.mjs, so the numbers here are only the look. ---- */
+.pq-slide {
+  --fcaj-foot-drop: 64px;  /* read by layout-audit: the old footer band starts at 983 + this, so only content below y 1047 is reported */
+  position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden;
+  background: var(--bg); color: var(--ink); font-family: var(--font); font-size: 40px; line-height: 1.25;
+}
+.pq-bg { position: absolute; inset: 0; background: var(--bg); }
+
+/* navigation: five segments, current one lit, slide counter (chrome: 26 px like the old footer) */
+.pq-nav { position: absolute; left: var(--pad-x); right: var(--pad-x); top: 0; height: 60px; display: flex; align-items: stretch; font-size: 26px; font-weight: 600; color: var(--muted); }
+.pq-seg { flex: 1 1 0; display: flex; align-items: center; gap: 12px; border-bottom: 6px solid var(--grid); margin-right: 14px; white-space: nowrap; }
+.pq-seg i { font-style: normal; flex: none; width: 34px; height: 34px; border-radius: 50%; border: 2px solid var(--slate-400); color: var(--slate-500); font-size: 22px; font-weight: 700; line-height: 30px; text-align: center; box-sizing: border-box; }
+.pq-seg.past { border-color: var(--slate-400); } .pq-seg.past i { background: var(--slate-500); border-color: var(--slate-500); color: var(--on-fill); }
+.pq-seg.cur { border-color: var(--accent); color: var(--ink); font-weight: 800; } .pq-seg.cur i { background: var(--accent); border-color: var(--accent); color: var(--on-fill); }
+.pq-count { flex: none; width: 150px; display: flex; align-items: center; justify-content: flex-end; border-bottom: 6px solid transparent; color: var(--accent); font-weight: 800; font-size: 28px; font-variant-numeric: tabular-nums; }
+.pq-count small { color: var(--muted); font-weight: 500; font-size: 26px; margin-left: 8px; }
+/* opener band: ink, 250 px, dark skin of the bar, big number, name and the question of the section */
+.pq-band { position: absolute; left: 0; top: 0; width: 1920px; height: 250px; background: var(--band); color: var(--on-fill); }
+.pq-band .pq-nav { color: var(--slate-400); }
+.pq-band .pq-seg { border-color: var(--slate-700); } .pq-band .pq-seg i { border-color: var(--slate-500); color: var(--slate-400); }
+.pq-band .pq-seg.past { border-color: var(--slate-500); } .pq-band .pq-seg.past i { background: var(--slate-500); border-color: var(--slate-500); color: var(--band); }
+.pq-band .pq-seg.cur { border-color: var(--on-dark); color: var(--on-fill); } .pq-band .pq-seg.cur i { background: var(--on-dark); border-color: var(--on-dark); color: var(--band); }
+.pq-band .pq-count { color: var(--on-dark); } .pq-band .pq-count small { color: var(--slate-400); }
+.pq-opn { position: absolute; left: var(--pad-x); top: 86px; font-weight: 800; font-size: 132px; line-height: 132px; letter-spacing: -0.04em; color: var(--on-dark); font-variant-numeric: tabular-nums; }
+.pq-opk { position: absolute; left: 292px; top: 88px; font-size: 26px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--on-dark); }
+.pq-opname { position: absolute; left: 292px; top: 122px; font-size: 76px; line-height: 84px; font-weight: 800; letter-spacing: -0.025em; white-space: nowrap; }
+.pq-opq { position: absolute; left: 1010px; right: var(--pad-x); top: 96px; font-size: 40px; line-height: 52px; font-weight: 500; color: var(--slate-200); border-left: 6px solid var(--on-dark); padding-left: 24px; }
+/* mini marker: a 52 px line for slides where the picture speaks */
+.pq-mini { position: absolute; left: var(--pad-x); right: var(--pad-x); top: 0; height: 52px; display: flex; align-items: center; gap: 14px; font-size: 26px; font-weight: 600; color: var(--muted); }
+.pq-mini i { font-style: normal; width: 34px; height: 34px; border-radius: 50%; background: var(--accent); color: var(--on-fill); font-size: 22px; font-weight: 700; line-height: 34px; text-align: center; }
+.pq-mini b { color: var(--ink); font-weight: 800; }
+.pq-dots { display: flex; gap: 8px; margin-left: 10px; } .pq-dots u { width: 28px; height: 6px; border-radius: 3px; background: var(--grid); } .pq-dots u.p { background: var(--slate-400); } .pq-dots u.c { background: var(--accent); }
+.pq-mini em { margin-left: auto; font-style: normal; color: var(--accent); font-weight: 800; font-size: 28px; font-variant-numeric: tabular-nums; } .pq-mini small { color: var(--muted); font-weight: 500; font-size: 26px; margin-left: 8px; }
+
+/* title: a statement, 54 px bold, one line or two even lines; top and height are inline from the layout geometry */
+.pq-head { position: absolute; left: var(--pad-x); right: var(--pad-x); }
+.pq-head::before { content: ""; position: absolute; left: -36px; top: 8px; width: 10px; height: 46px; border-radius: 3px; background: var(--accent); }
+.pq-title { margin: 0; overflow: visible; font-weight: 800; font-size: 54px; line-height: 62px; letter-spacing: -0.025em; text-wrap: balance; color: var(--ink); }
+/* key point: the sentence under the title (full width) or at the top of the text column (blue bar) */
+.pq-key { margin: 0; font-size: 40px; line-height: 52px; font-weight: 500; color: var(--slate-700); text-wrap: pretty; }
+.pq-key-top { position: absolute; }
+.pq-key-bar { border-left: 8px solid var(--accent); padding-left: 24px; color: var(--ink); }
+
+.pq-body { position: absolute; }
+.pq-plate { position: absolute; border-radius: 18px; background: var(--surface); overflow: hidden; }
+.pq-plate-free { background: none; border-radius: 0; overflow: visible; }
+/* ---- data colours, usable by every slide ---- */
+.pq-classical { color: var(--classical); } .pq-pq { color: var(--pq); } .pq-attacker { color: var(--attacker); }
+.pq-bg-classical { background: var(--classical-soft); } .pq-bg-pq { background: var(--pq-soft); } .pq-bg-attacker { background: var(--attacker-soft); }
+.pq-bg-hybrid { background: var(--hybrid); color: var(--on-fill); }
+.pq-mono { font-family: var(--font); font-weight: 600; }
+
+/* ---- ledger table: slate header over an ink rule, slate row rules, no zebra, no verticals, 40 px text ---- */
+.pq-table { width: 100%; border-collapse: collapse; font-size: 40px; line-height: 48px; }
+.pq-table th { text-align: left; font-weight: 600; font-size: 28px; color: var(--muted); padding: 14px 18px; border-bottom: 2px solid var(--ink); }
+.pq-table td { padding: 12px 18px; border-bottom: 1.5px solid var(--grid); vertical-align: middle; }
+.pq-table td.num, .pq-table td.mono { font-family: var(--font); font-weight: 600; font-size: 36px; font-variant-numeric: tabular-nums; }
+.pq-table tr.pq-dashed td { border-bottom: 3px dashed var(--muted); }
+.pq-table tr:last-child td { border-bottom: 0; }
+
+/* ---- skeleton (storyboard) boxes: grey, with numbered beat markers; replaced slide by slide ---- */
+.sk-wrap { position: absolute; inset: 0; padding: 26px 30px 24px; display: flex; flex-direction: column; gap: 18px; }
+.sk-visual { flex: 1 1 auto; min-height: 0; background: #E2E8F0; border: 2px dashed #94A3B8; border-radius: 12px; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 14px 34px; text-align: center; }
+.sk-kind { font-weight: 700; font-size: 32px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.sk-desc { margin-top: 10px; font-size: 34px; line-height: 42px; color: var(--ink); max-height: 126px; overflow: hidden; }
+.sk-row { flex: none; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 22px; }
+.sk-marker { display: flex; align-items: center; gap: 16px; height: 62px; padding: 0 16px 0 10px; background: #fff; border: 2px solid #94A3B8; border-radius: 10px; overflow: hidden; }
+.sk-n { flex: none; width: 42px; height: 42px; border-radius: 50%; background: var(--ink); color: var(--bg); font-weight: 700; font-size: 26px; line-height: 42px; text-align: center; }
+.sk-t { font-size: 28px; line-height: 30px; color: var(--ink); max-height: 60px; overflow: hidden; }

@@ -1,0 +1,826 @@
+{
+ "1": {
+  "section": 0,
+  "marker": "counter",
+  "layout": "L2",
+  "form": "",
+  "text": "none",
+  "keyPoint": "",
+  "labels": [],
+  "opener": null
+ },
+ "2": {
+  "section": 0,
+  "marker": "bar",
+  "layout": "L12",
+  "form": "",
+  "text": "key",
+  "keyPoint": "Five parts, from the mathematics of TLS to what is deployed today.",
+  "labels": [],
+  "opener": null
+ },
+ "3": {
+  "section": 1,
+  "marker": "band",
+  "layout": "L8",
+  "form": "F3",
+  "text": "key+labels",
+  "keyPoint": "A key exchange agrees a secret, a signature proves who holds it, and symmetric encryption protects the traffic.",
+  "labels": [
+   {
+    "n": 0,
+    "text": "Key exchange: agree in public"
+   },
+   {
+    "n": 0,
+    "text": "Signature: prove identity"
+   },
+   {
+    "n": 0,
+    "text": "Symmetric key: encrypts the traffic"
+   }
+  ],
+  "opener": "How do the classical algorithms in TLS work?"
+ },
+ "4": {
+  "section": 1,
+  "marker": "bar",
+  "layout": "L3",
+  "form": "",
+  "text": "key+labels",
+  "keyPoint": "Multiplying two primes is easy. Factoring the product is hard without the key.",
+  "labels": [
+   {
+    "n": 0,
+    "text": "p x q easy"
+   },
+   {
+    "n": 0,
+    "text": "n to p and q hard"
+   },
+   {
+    "n": 0,
+    "text": "The private key is the trapdoor"
+   }
+  ],
+  "opener": null
+ },
+ "5": {
+  "section": 1,
+  "marker": "bar",
+  "layout": "L5",
+  "form": "F3",
+  "text": "key+labels",
+  "keyPoint": "In TLS, RSA wraps a key for the server (TLS 1.2 only, no forward secrecy) or signs (certificates, CertificateVerify).",
+  "labels": [
+   {
+    "n": 0,
+    "text": "Key transport: TLS 1.2 only"
+   },
+   {
+    "n": 0,
+    "text": "Signature: CertificateVerify"
+   },
+   {
+    "n": 0,
+    "text": "Signature: certificates"
+   }
+  ],
+  "opener": null
+ },
+ "6": {
+  "section": 1,
+  "marker": "mini",
+  "layout": "L2",
+  "form": "",
+  "text": "none",
+  "keyPoint": "",
+  "labels": [],
+  "opener": null
+ },
+ "7": {
+  "section": 1,
+  "marker": "bar",
+  "layout": "L10",
+  "form": "F2",
+  "text": "key",
+  "keyPoint": "At 128-bit security ECC needs 256 bits and RSA 3072: a key 12 times smaller.",
+  "labels": [],
+  "opener": null
+ },
+ "8": {
+  "section": 1,
+  "marker": "bar",
+  "layout": "L4",
+  "form": "",
+  "text": "key",
+  "keyPoint": "Hopping a point along a curve a times is easy. Finding a from the end point is hard. ECDH is DH with this hop.",
+  "labels": [],
+  "opener": null
+ },
+ "9": {
+  "section": 1,
+  "marker": "bar",
+  "layout": "L8",
+  "form": "F3",
+  "text": "key+labels",
+  "keyPoint": "Only the curve and the key_share size change.",
+  "labels": [
+   {
+    "n": 0,
+    "text": "X25519: 32 B"
+   },
+   {
+    "n": 0,
+    "text": "P-256: 65 B"
+   },
+   {
+    "n": 0,
+    "text": "P-384: 97 B"
+   }
+  ],
+  "opener": null
+ },
+ "10": {
+  "section": 1,
+  "marker": "bar",
+  "layout": "L9",
+  "form": "F1",
+  "text": "key+labels",
+  "keyPoint": "Five ways to agree a key in TLS. Every one rests on a problem that Shor's algorithm solves.",
+  "labels": [
+   {
+    "n": 0,
+    "text": "Elliptic curve: X25519, P-256, P-384"
+   },
+   {
+    "n": 0,
+    "text": "Finite field: ffdhe2048, 256 B"
+   },
+   {
+    "n": 0,
+    "text": "RSA transport: no forward secrecy in TLS 1.2"
+   }
+  ],
+  "opener": null
+ },
+ "11": {
+  "section": 1,
+  "marker": "bar",
+  "layout": "L7",
+  "form": "F6",
+  "text": "key+labels",
+  "keyPoint": "ECDSA and EdDSA sign with the curve hardness ECDH uses: one problem, two jobs.",
+  "labels": [
+   {
+    "n": 0,
+    "text": "RSA signature"
+   },
+   {
+    "n": 0,
+    "text": "ECDSA"
+   },
+   {
+    "n": 0,
+    "text": "EdDSA (Ed25519)"
+   },
+   {
+    "n": 0,
+    "text": "ECDH: key exchange only"
+   }
+  ],
+  "opener": null
+ },
+ "12": {
+  "section": 1,
+  "marker": "bar",
+  "layout": "L10",
+  "form": "F5",
+  "text": "key",
+  "keyPoint": "Signatures: RSA-2048 256 B, ECDSA P-256 70 to 72 B (derived), Ed25519 64 B.",
+  "labels": [],
+  "opener": null
+ },
+ "13": {
+  "section": 1,
+  "marker": "mini",
+  "layout": "L3",
+  "form": "",
+  "text": "none",
+  "keyPoint": "",
+  "labels": [],
+  "opener": null
+ },
+ "14": {
+  "section": 1,
+  "marker": "bar",
+  "layout": "L7",
+  "form": "",
+  "text": "key+labels",
+  "keyPoint": "The server's RSA key wraps the session secret, so a later key theft opens it.",
+  "labels": [
+   {
+    "n": 1,
+    "text": "Round trip: ClientHello to ServerHelloDone"
+   },
+   {
+    "n": 2,
+    "text": "Round trip: ClientKeyExchange and Finished"
+   },
+   {
+    "n": 3,
+    "text": "RSA branch: no forward secrecy"
+   }
+  ],
+  "opener": null
+ },
+ "15": {
+  "section": 1,
+  "marker": "bar",
+  "layout": "L7",
+  "form": "",
+  "text": "key+labels",
+  "keyPoint": "Keys derive after ServerHello, so Certificate and Finished travel encrypted.",
+  "labels": [
+   {
+    "n": 1,
+    "text": "ClientHello with key_share"
+   },
+   {
+    "n": 2,
+    "text": "ServerHello with key_share, keys derived"
+   },
+   {
+    "n": 3,
+    "text": "Encrypted Certificate and Finished"
+   }
+  ],
+  "opener": null
+ },
+ "16": {
+  "section": 1,
+  "marker": "bar",
+  "layout": "L3",
+  "form": "",
+  "text": "key+labels",
+  "keyPoint": "Post-quantum swaps hit exactly two spots: key exchange and signing.",
+  "labels": [
+   {
+    "n": 0,
+    "text": "Key exchange: key_share"
+   },
+   {
+    "n": 0,
+    "text": "Signing: chain and CertificateVerify"
+   }
+  ],
+  "opener": null
+ },
+ "17": {
+  "section": 1,
+  "marker": "bar",
+  "layout": "L4",
+  "form": "",
+  "text": "key",
+  "keyPoint": "Each certificate is signed by its issuer, so the chain from leaf to root is a chain of signatures.",
+  "labels": [],
+  "opener": null
+ },
+ "18": {
+  "section": 1,
+  "marker": "mini",
+  "layout": "L2",
+  "form": "",
+  "text": "none",
+  "keyPoint": "",
+  "labels": [],
+  "opener": null
+ },
+ "19": {
+  "section": 2,
+  "marker": "band",
+  "layout": "L5",
+  "form": "",
+  "text": "key+labels",
+  "keyPoint": "A repeating pattern hides a period that a quantum computer can read. Random data has none.",
+  "labels": [
+   {
+    "n": 0,
+    "text": "No structure: no speedup"
+   },
+   {
+    "n": 0,
+    "text": "Hidden period: quantum speedup"
+   }
+  ],
+  "opener": "What can a quantum computer break, and when?"
+ },
+ "20": {
+  "section": 2,
+  "marker": "bar",
+  "layout": "L3",
+  "form": "",
+  "text": "key+labels",
+  "keyPoint": "Shor finds the period: the factor for RSA, the exponent for DH and ECDH.",
+  "labels": [
+   {
+    "n": 0,
+    "text": "Repeating row"
+   },
+   {
+    "n": 0,
+    "text": "Machine reads the period r"
+   },
+   {
+    "n": 0,
+    "text": "r gives the factor or the exponent"
+   }
+  ],
+  "opener": null
+ },
+ "21": {
+  "section": 2,
+  "marker": "bar",
+  "layout": "L9",
+  "form": "F4",
+  "text": "key+labels",
+  "keyPoint": "Shor breaks every classical algorithm of slides 10 and 12. Each has a post-quantum replacement.",
+  "labels": [
+   {
+    "n": 0,
+    "text": "Does this job"
+   },
+   {
+    "n": 0,
+    "text": "Shor solves this problem"
+   },
+   {
+    "n": 0,
+    "text": "Replacement"
+   }
+  ],
+  "opener": null
+ },
+ "22": {
+  "section": 2,
+  "marker": "bar",
+  "layout": "L10",
+  "form": "F2",
+  "text": "key",
+  "keyPoint": "Grover halves the exponent, parallelism limits it: AES-256, SHA-384 stay safe.",
+  "labels": [],
+  "opener": null
+ },
+ "23": {
+  "section": 2,
+  "marker": "bar",
+  "layout": "L14",
+  "form": "",
+  "text": "key",
+  "keyPoint": "No such machine exists, but the estimate for factoring RSA-2048 fell from 20 million qubits to under one million.",
+  "labels": [],
+  "opener": null
+ },
+ "24": {
+  "section": 2,
+  "marker": "bar",
+  "layout": "L6",
+  "form": "",
+  "text": "key",
+  "keyPoint": "An attacker can record encrypted traffic today and decrypt it once a quantum computer exists. Key exchange is the target.",
+  "labels": [],
+  "opener": null
+ },
+ "25": {
+  "section": 2,
+  "marker": "bar",
+  "layout": "L4",
+  "form": "",
+  "text": "key",
+  "keyPoint": "A signature is checked during the handshake, so a recording gives nothing to forge.",
+  "labels": [],
+  "opener": null
+ },
+ "26": {
+  "section": 2,
+  "marker": "bar",
+  "layout": "L6",
+  "form": "F7",
+  "text": "key+labels",
+  "keyPoint": "NIST will deprecate quantum-vulnerable public-key algorithms after 2030 and disallow them after 2035.",
+  "labels": [
+   {
+    "n": 0,
+    "text": "After 2030: deprecate"
+   },
+   {
+    "n": 0,
+    "text": "After 2035: disallow"
+   },
+   {
+    "n": 0,
+    "text": "High-value systems: key establishment by 31 Dec 2030, signatures by 31 Dec 2031"
+   }
+  ],
+  "opener": null
+ },
+ "27": {
+  "section": 3,
+  "marker": "band",
+  "layout": "L4",
+  "form": "",
+  "text": "key+labels",
+  "keyPoint": "A lattice is a regular grid of points; the hard part is the shortest vector between them.",
+  "labels": [
+   {
+    "n": 0,
+    "text": "Good basis finds the short vector"
+   },
+   {
+    "n": 0,
+    "text": "Bad basis winds around"
+   },
+   {
+    "n": 0,
+    "text": "Shortest vector"
+   }
+  ],
+  "opener": "What replaces the problems Shor breaks?"
+ },
+ "28": {
+  "section": 3,
+  "marker": "bar",
+  "layout": "L12",
+  "form": "",
+  "text": "key",
+  "keyPoint": "Linear equations are easy to solve. Adding small noise makes the secret hard to recover.",
+  "labels": [],
+  "opener": null
+ },
+ "29": {
+  "section": 3,
+  "marker": "bar",
+  "layout": "L5",
+  "form": "F10",
+  "text": "key+labels",
+  "keyPoint": "Without noise, three equations give the secret by elimination. With noise, the same equations fail.",
+  "labels": [
+   {
+    "n": 0,
+    "text": "No noise: solved"
+   },
+   {
+    "n": 0,
+    "text": "With noise: fails"
+   },
+   {
+    "n": 0,
+    "text": "Toy numbers"
+   }
+  ],
+  "opener": null
+ },
+ "30": {
+  "section": 3,
+  "marker": "bar",
+  "layout": "L3",
+  "form": "",
+  "text": "key",
+  "keyPoint": "Module-LWE: the public key is a polynomial matrix times the secret, plus noise.",
+  "labels": [],
+  "opener": null
+ },
+ "31": {
+  "section": 3,
+  "marker": "bar",
+  "layout": "L7",
+  "form": "",
+  "text": "key+labels",
+  "keyPoint": "The server wraps a secret to the client's key; only the client can open it.",
+  "labels": [
+   {
+    "n": 1,
+    "text": "Client publishes an open lockbox"
+   },
+   {
+    "n": 2,
+    "text": "Server locks a secret inside"
+   },
+   {
+    "n": 3,
+    "text": "Client opens it with its private key"
+   }
+  ],
+  "opener": null
+ },
+ "32": {
+  "section": 3,
+  "marker": "bar",
+  "layout": "L2",
+  "form": "",
+  "text": "key",
+  "keyPoint": "ML-KEM has three operations: KeyGen, Encaps and Decaps. The encapsulation key is 1184 bytes, the ciphertext 1088 bytes.",
+  "labels": [],
+  "opener": null
+ },
+ "33": {
+  "section": 3,
+  "marker": "bar",
+  "layout": "L5",
+  "form": "",
+  "text": "key",
+  "keyPoint": "NIST says ML-KEM is believed to be secure. SIKE, once a candidate, broke in about ten minutes on a single core.",
+  "labels": [],
+  "opener": null
+ },
+ "34": {
+  "section": 4,
+  "marker": "band",
+  "layout": "L8",
+  "form": "F3",
+  "text": "key+labels",
+  "keyPoint": "NIST published ML-KEM for key exchange (FIPS 203) and ML-DSA and SLH-DSA for signatures (FIPS 204, 205).",
+  "labels": [
+   {
+    "n": 0,
+    "text": "FIPS 203: ML-KEM, Module-LWE"
+   },
+   {
+    "n": 0,
+    "text": "FIPS 204: ML-DSA, module lattices"
+   },
+   {
+    "n": 0,
+    "text": "FIPS 205: SLH-DSA, hash functions"
+   }
+  ],
+  "opener": "What did NIST standardize, and what does it cost?"
+ },
+ "35": {
+  "section": 4,
+  "marker": "bar",
+  "layout": "L10",
+  "form": "F2",
+  "text": "key+labels",
+  "keyPoint": "The X25519MLKEM768 share is 1216 bytes, not 32: about 38 times larger.",
+  "labels": [
+   {
+    "n": 0,
+    "text": "X25519 32 B"
+   },
+   {
+    "n": 0,
+    "text": "ML-KEM-768 1184 B"
+   },
+   {
+    "n": 0,
+    "text": "X25519MLKEM768 1216 B"
+   }
+  ],
+  "opener": null
+ },
+ "36": {
+  "section": 4,
+  "marker": "bar",
+  "layout": "L14",
+  "form": "",
+  "text": "key",
+  "keyPoint": "ML-KEM costs bandwidth, not computation: about 1 KB per peer instead of 32 bytes, and +4% median handshake latency.",
+  "labels": [],
+  "opener": null
+ },
+ "37": {
+  "section": 4,
+  "marker": "mini",
+  "layout": "L4",
+  "form": "",
+  "text": "none",
+  "keyPoint": "",
+  "labels": [],
+  "opener": null
+ },
+ "38": {
+  "section": 4,
+  "marker": "bar",
+  "layout": "L3",
+  "form": "",
+  "text": "key",
+  "keyPoint": "The hybrid combines both secrets and stays safe while either half holds.",
+  "labels": [],
+  "opener": null
+ },
+ "39": {
+  "section": 4,
+  "marker": "bar",
+  "layout": "L5",
+  "form": "F2",
+  "text": "key+labels",
+  "keyPoint": "Same job, signatures about 40 times larger: ML-DSA-44 signs with 2420 B where Ed25519 uses 64 B.",
+  "labels": [
+   {
+    "n": 0,
+    "text": "Ed25519: 32 B and 64 B"
+   },
+   {
+    "n": 0,
+    "text": "ML-DSA-44: 1312 B and 2420 B"
+   },
+   {
+    "n": 0,
+    "text": "ML-DSA-87: 2592 B and 4627 B"
+   }
+  ],
+  "opener": null
+ },
+ "40": {
+  "section": 4,
+  "marker": "bar",
+  "layout": "L6",
+  "form": "F7",
+  "text": "key",
+  "keyPoint": "SLH-DSA keeps a 32-byte public key, but its signature grows from 7856 to 29792 bytes.",
+  "labels": [],
+  "opener": null
+ },
+ "41": {
+  "section": 4,
+  "marker": "bar",
+  "layout": "L5",
+  "form": "F3",
+  "text": "key+labels",
+  "keyPoint": "ML-DSA is built on module lattices, SLH-DSA on hash functions. ML-DSA-44 has a 1312-byte key, SLH-DSA a 32-byte key.",
+  "labels": [
+   {
+    "n": 0,
+    "text": "ML-DSA (FIPS 204): key 1312 B, signature 2420 B"
+   },
+   {
+    "n": 0,
+    "text": "SLH-DSA (FIPS 205): key 32 B, signature 7856 B"
+   }
+  ],
+  "opener": null
+ },
+ "42": {
+  "section": 4,
+  "marker": "bar",
+  "layout": "L2",
+  "form": "",
+  "text": "key",
+  "keyPoint": "Swapping in post-quantum signatures would add about 14 KB to a handshake, which is why authentication lags.",
+  "labels": [],
+  "opener": null
+ },
+ "43": {
+  "section": 5,
+  "marker": "band",
+  "layout": "L3",
+  "form": "",
+  "text": "key+labels",
+  "keyPoint": "The client offers a hybrid group; the server selects it or stays classical.",
+  "labels": [
+   {
+    "n": 1,
+    "text": "Client offers hybrid first"
+   },
+   {
+    "n": 2,
+    "text": "Server supports it: hybrid"
+   },
+   {
+    "n": 3,
+    "text": "No support: X25519"
+   }
+  ],
+  "opener": "Who ships it today?"
+ },
+ "44": {
+  "section": 5,
+  "marker": "bar",
+  "layout": "L8",
+  "form": "F3",
+  "text": "key",
+  "keyPoint": "Every major browser offers hybrid key exchange by default: Chrome and Edge from 131, Firefox from 132, Safari from 26.",
+  "labels": [],
+  "opener": null
+ },
+ "45": {
+  "section": 5,
+  "marker": "bar",
+  "layout": "L7",
+  "form": "",
+  "text": "key+labels",
+  "keyPoint": "iOS 26 and macOS Tahoe 26 offer X25519MLKEM768. Some legacy servers fail.",
+  "labels": [
+   {
+    "n": 1,
+    "text": "System-wide on"
+   },
+   {
+    "n": 2,
+    "text": "Larger ClientHello"
+   },
+   {
+    "n": 3,
+    "text": "Legacy server: handshake fails"
+   }
+  ],
+  "opener": null
+ },
+ "46": {
+  "section": 5,
+  "marker": "bar",
+  "layout": "L9",
+  "form": "F1",
+  "text": "key+labels",
+  "keyPoint": "Android 17 has no post-quantum key exchange in its TLS stack. Dart's dart:io never negotiates a hybrid group.",
+  "labels": [
+   {
+    "n": 0,
+    "text": "Android: 17 no, 18 reported (dashed)"
+   },
+   {
+    "n": 0,
+    "text": "Apple: iOS 26 yes"
+   },
+   {
+    "n": 0,
+    "text": "Flutter: dart:io no, cronet_http and cupertino_http yes"
+   }
+  ],
+  "opener": null
+ },
+ "47": {
+  "section": 5,
+  "marker": "bar",
+  "layout": "L4",
+  "form": "",
+  "text": "key",
+  "keyPoint": "ALB and NLB policies with PQ in the name offer three hybrid groups, on TLS 1.3 only.",
+  "labels": [],
+  "opener": null
+ },
+ "48": {
+  "section": 5,
+  "marker": "mini",
+  "layout": "L2",
+  "form": "",
+  "text": "none",
+  "keyPoint": "",
+  "labels": [],
+  "opener": null
+ },
+ "49": {
+  "section": 5,
+  "marker": "bar",
+  "layout": "L3",
+  "form": "",
+  "text": "key",
+  "keyPoint": "OpenSSL 3.5 shipped on 8 April 2025 with ML-KEM, ML-DSA and SLH-DSA.",
+  "labels": [],
+  "opener": null
+ },
+ "50": {
+  "section": 5,
+  "marker": "bar",
+  "layout": "L5",
+  "form": "F8",
+  "text": "key+labels",
+  "keyPoint": "Key exchange is post-quantum in browsers today. Public certificates are not: Chrome pursues Merkle Tree Certificates.",
+  "labels": [
+   {
+    "n": 0,
+    "text": "Key exchange: yes"
+   },
+   {
+    "n": 0,
+    "text": "Certificates: no"
+   },
+   {
+    "n": 0,
+    "text": "Chrome plan: Merkle Tree Certificates"
+   }
+  ],
+  "opener": null
+ },
+ "51": {
+  "section": 6,
+  "marker": "bar",
+  "layout": "L11",
+  "form": "",
+  "text": "key",
+  "keyPoint": "Solved, partial, open: the next decade closes the signing gap.",
+  "labels": [],
+  "opener": null
+ },
+ "52": {
+  "section": 6,
+  "marker": "bar",
+  "layout": "L13",
+  "form": "F9",
+  "text": "key",
+  "keyPoint": "Every figure in this deck has a primary source. Press Next to page through the table.",
+  "labels": [],
+  "opener": null
+ }
+}

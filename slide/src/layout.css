@@ -1,0 +1,92 @@
+/* Layout library. SHARED FILE. Look B variables from look.css, Inter only.
+   Geometry (left, top, width, height) is inline, written by engine/deck/frame.mjs from slide/src/layouts.mjs; this file is the look of
+   the parts. Text the audience reads is 40 px or more; 26 px is chrome (axis ticks, bar). A slide's own rules stay in its style.css (#sNN ...). */
+
+/* ---- text column (L3, L4, L7) and takeaway panel (L10) ---- */
+.pq-col { position: absolute; display: flex; flex-direction: column; gap: 40px; }
+.pq-col .pq-key-bar { flex: none; }
+.pq-panel { background: var(--surface); border-radius: 18px; padding: 32px 36px; box-sizing: border-box; gap: 20px; }
+.pq-key-panel { color: var(--slate-700); }
+
+/* labels: numbered notes (disc), legend items (swatch) or plain phrases; id <slide>-lab<k>, lit by lab(tl, id, k) */
+.pq-labs { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 18px; }
+.pq-lab { display: flex; gap: 18px; align-items: flex-start; font-size: 40px; line-height: 50px; font-weight: 500; color: var(--ink); }
+.pq-n, .pq-disc { flex: none; width: 52px; height: 52px; border-radius: 50%; background: var(--ink); color: var(--on-fill); font-size: 30px; line-height: 52px; text-align: center; font-weight: 700; font-style: normal; }
+.pq-lab .pq-n { margin-top: -1px; }
+.pq-disc { position: absolute; box-sizing: border-box; }
+.pq-sw { flex: none; width: 56px; height: 12px; border-radius: 6px; margin-top: 19px; background: var(--ink); }
+.pq-sw-classical { background: var(--classical); } .pq-sw-pq { background: var(--pq); } .pq-sw-attacker { background: var(--attacker); } .pq-sw-hybrid { background: var(--hybrid); } .pq-sw-muted { background: var(--muted); }
+.pq-sw-dash { background: repeating-linear-gradient(90deg, var(--muted) 0 14px, transparent 14px 22px); }
+.pq-leg { display: flex; gap: 18px; align-items: flex-start; font-size: 40px; line-height: 50px; font-weight: 500; }
+.pq-strip { position: absolute; flex-direction: row; gap: 56px; align-items: center; }   /* L2 legend strip */
+
+/* ---- cards on a plate: white, grid border (look B: cards on the slate plate are white) ---- */
+.pq-card { position: absolute; background: var(--bg); border: 1.5px solid var(--grid); border-radius: 14px; box-sizing: border-box; overflow: hidden; }
+
+/* ---- bars to scale (L10, L5; F2): rows are absolute inside the plate or column card ---- */
+.pq-brow { position: absolute; }
+.pq-blab { font-size: 40px; line-height: 46px; font-weight: 700; white-space: nowrap; }
+.pq-bline { display: flex; align-items: center; margin-top: 4px; }
+.pq-bar { display: block; height: 56px; border-radius: 10px; flex: none; }
+.pq-bval { font-size: 40px; line-height: 48px; font-weight: 700; margin-left: 16px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.pq-ax { position: absolute; font-size: 26px; font-weight: 600; color: var(--muted); }
+.pq-ax-t { font-size: 28px; }
+.pq-gl { position: absolute; width: 0; border-left: 2px dashed var(--grid); }
+
+/* ---- two-column comparison (L5) ---- */
+.pq-ccol { position: absolute; background: var(--surface); border-radius: 18px; overflow: hidden; }
+.pq-chead { position: absolute; left: 0; right: 0; top: 0; height: 76px; color: var(--on-fill); font-size: 44px; line-height: 76px; font-weight: 800; padding-left: 32px; }
+.pq-crow { position: absolute; }
+.pq-cname { display: flex; justify-content: space-between; align-items: baseline; font-size: 40px; line-height: 48px; font-weight: 700; }
+.pq-csub { font-weight: 600; color: var(--slate-700); }
+.pq-takeaway { position: absolute; border-radius: 18px; background: var(--ink); color: var(--on-fill); }
+.pq-take-n { position: absolute; left: 44px; top: 16px; font-size: 132px; line-height: 164px; font-weight: 800; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+.pq-take-t { position: absolute; font-size: 40px; line-height: 52px; font-weight: 500; }
+.pq-take-s { position: absolute; font-size: 26px; line-height: 32px; font-weight: 500; color: var(--slate-200); }
+
+/* ---- definition cards (L8) ---- */
+.pq-def { position: absolute; background: var(--bg); border: 1.5px solid var(--grid); border-radius: 18px; box-sizing: border-box; padding: 32px 36px; }
+.pq-def-t { font-size: 44px; line-height: 52px; font-weight: 800; letter-spacing: -0.01em; }
+.pq-def-m { margin-top: 14px; font-size: 40px; line-height: 50px; font-weight: 500; color: var(--slate-700); }
+.pq-def-f { position: absolute; left: 36px; right: 36px; bottom: 28px; font-size: 56px; line-height: 64px; font-weight: 800; font-variant-numeric: tabular-nums; }
+
+/* ---- matrix (L9): dots, chips, ledger header 28 px as in the table ---- */
+.pq-mx { border-collapse: collapse; }
+.pq-mx th { font-size: 28px; font-weight: 700; text-align: left; color: var(--muted); padding: 0 18px 14px; border-bottom: 2px solid var(--ink); }
+.pq-mx td { padding: 0 18px; height: 90px; white-space: nowrap; border-bottom: 1.5px solid var(--grid); font-size: 40px; font-weight: 600; vertical-align: middle; }
+.pq-mx tr:last-child td { border-bottom: 0; }
+.pq-mx td.c, .pq-mx th.c { text-align: center; }
+.pq-dot { display: inline-block; width: 40px; height: 40px; border-radius: 50%; vertical-align: middle; box-sizing: border-box; border: 3px solid var(--grid); }
+.pq-dot.on { border-color: transparent; }
+.pq-chip { display: inline-block; padding: 4px 16px; border-radius: 10px; font-weight: 700; font-size: 40px; line-height: 48px; margin: 3px 8px 3px 0; }
+.pq-chip-pq { background: var(--pq-soft); color: var(--pq); } .pq-chip-classical { background: var(--classical-soft); color: var(--classical); } .pq-chip-attacker { background: var(--attacker-soft); color: var(--attacker); }
+.pq-pill { display: inline-block; padding: 2px 22px; border-radius: 999px; font-weight: 700; font-size: 40px; line-height: 48px; }
+.pq-pill-pq { background: var(--pq-soft); color: var(--pq); } .pq-pill-classical { background: var(--classical-soft); color: var(--classical); } .pq-pill-attacker { background: var(--attacker-soft); color: var(--attacker); } .pq-pill-muted { background: var(--surface); color: var(--muted); border: 1.5px solid var(--grid); }
+
+/* ---- timeline or ladder (L6) ---- */
+.pq-rail-line { position: absolute; left: 0; right: 0; height: 6px; margin-top: -3px; border-radius: 3px; background: var(--grid); }
+.pq-mark { position: absolute; }
+.pq-mk-l { position: absolute; left: 0; right: 0; text-align: center; font-size: 40px; line-height: 48px; font-weight: 800; }
+.pq-mk-d { position: absolute; width: 28px; height: 28px; border-radius: 50%; background: var(--ink); }
+.pq-mk-c { position: absolute; left: 0; right: 0; padding: 22px 24px; box-sizing: border-box; background: var(--bg); border: 1.5px solid var(--grid); border-radius: 14px; font-size: 40px; line-height: 50px; font-weight: 500; color: var(--slate-700); }
+
+/* ---- process strip (L12) ---- */
+.pq-step { position: absolute; background: var(--bg); border: 1.5px solid var(--grid); border-radius: 18px; box-sizing: border-box; padding: 28px 28px; }
+.pq-step-n { width: 52px; height: 52px; border-radius: 50%; background: var(--accent); color: var(--on-fill); font-size: 30px; line-height: 52px; text-align: center; font-weight: 700; }
+.pq-step-t { margin-top: 18px; font-size: 44px; line-height: 52px; font-weight: 800; }
+.pq-step-d { margin-top: 8px; font-size: 40px; line-height: 50px; font-weight: 500; color: var(--slate-700); }
+.pq-arrow { position: absolute; text-align: center; font-size: 56px; line-height: 40px; color: var(--muted); font-weight: 700; }
+
+/* ---- keynote tiles (L11) ---- */
+.pq-tile { position: absolute; border-radius: 18px; box-sizing: border-box; padding: 18px 26px; background: var(--bg); border: 1.5px solid var(--grid); overflow: hidden; }
+.pq-tile-classical { background: var(--classical-soft); } .pq-tile-pq { background: var(--pq-soft); } .pq-tile-attacker { background: var(--attacker-soft); } .pq-tile-ink { background: var(--ink); color: var(--on-fill); border-color: var(--ink); }
+.pq-tile-b { font-size: 76px; line-height: 84px; font-weight: 800; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.pq-tile-x { font-size: 40px; line-height: 48px; font-weight: 600; }
+
+/* ---- big number (L14) ---- */
+.pq-big { position: absolute; font-size: 170px; line-height: 170px; font-weight: 800; letter-spacing: -0.05em; font-variant-numeric: tabular-nums; }
+.pq-big-u { position: absolute; font-size: 44px; line-height: 52px; font-weight: 800; }
+.pq-big-l { position: absolute; font-size: 40px; line-height: 52px; font-weight: 500; color: var(--slate-700); }
+
+/* ---- unbuilt slide (meta.built false): the old picture sits at the top of the full-width plate until its markup is converted ---- */
+.pq--legacy .pq-plate > * { max-width: none; }
