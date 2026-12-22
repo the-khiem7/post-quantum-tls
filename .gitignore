@@ -1,0 +1,10 @@
+node_modules/
+.hyperframes/
+skills-lock.json
+_site/
+.work/
+.vercel/
+content/**/quiz/
+/content/speaker/
+slide/.work/
+slide/.hyperframes/
