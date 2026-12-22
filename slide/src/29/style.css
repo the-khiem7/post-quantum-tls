@@ -1,0 +1,5 @@
+/* Rules of slide 29 only (layout L5: two worked columns and a strip). */
+#s29 .s29-row { font-size: 40px; line-height: 48px; font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
+#s29 .s29-res { font-weight: 800; }
+#s29 .s29-nz { color: var(--on-fill); background: var(--pq); border-radius: 8px; padding: 0 12px; font-weight: 700; }
+#s29 .s29-fail { color: var(--attacker); }

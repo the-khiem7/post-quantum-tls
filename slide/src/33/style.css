@@ -1,0 +1,9 @@
+/* Rules of slide 33 only (layout L5: believed against broken, hedge strip). */
+#s33 .s33-in { position: absolute; left: 32px; right: 32px; top: 100px; }
+#s33 .s33-in p { margin: 0 0 12px; }
+#s33 .s33-q { font-size: 44px; line-height: 52px; font-weight: 800; color: var(--ink); }
+#s33 .s33-q.s33-pq { color: var(--pq); }
+#s33 .s33-sub { font-size: 40px; line-height: 50px; font-weight: 500; color: var(--ink); }
+#s33 .s33-meta { color: var(--slate-700); font-weight: 600; }
+#s33 .s33-stamp { position: absolute; right: 28px; top: 6px; border: 6px solid var(--ink); color: var(--ink); font-weight: 800; font-size: 40px; letter-spacing: 0.12em; text-transform: uppercase; padding: 4px 16px; transform: rotate(-7deg); background: var(--bg); border-radius: 8px; }
+#s33 .s33-hy { position: absolute; left: 36px; top: 30px; bottom: 30px; width: 22px; border-radius: 11px; background: var(--hybrid); }

@@ -1,0 +1,12 @@
+/* Rules of slide 28 only (layout L12: three step cards joined by arrows). */
+#s28 .s28-card { padding: 28px 30px; }
+#s28 .s28-body { margin-top: 26px; }
+#s28 .s28-ln { font-size: 40px; line-height: 50px; margin-bottom: 22px; white-space: nowrap; color: var(--ink); }
+#s28 .s28-ln sub { font-size: 40px; vertical-align: baseline; position: relative; top: 8px; }
+#s28 .s28-s { color: var(--pq); font-weight: 800; }
+#s28 .s28-noise { display: inline-block; padding: 0 12px; background: var(--ink); color: var(--on-fill); border-radius: 8px; }
+#s28 .s28-big { font-size: 120px; line-height: 140px; font-weight: 800; color: var(--attacker); margin-top: 40px; }
+#s28 .s28-res { position: absolute; left: 30px; right: 30px; bottom: 28px; font-size: 40px; line-height: 50px; font-weight: 700; }
+#s28 .s28-ok { color: var(--pq); }
+#s28 .s28-bad { color: var(--attacker); }
+#s28 .s28-muted { color: var(--slate-700); font-weight: 600; }

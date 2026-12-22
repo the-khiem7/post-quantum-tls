@@ -1,0 +1,16 @@
+{
+  "titleLines": 2,
+  "density": "normal",
+  "footDrop": false,
+  "layout": "L4",
+  "text": "key+labels",
+  "marker": "band",
+  "opener": true,
+  "built": true,
+  "marks": [
+    "pq",
+    "dash",
+    "attacker"
+  ],
+  "keyLines": 4
+}
