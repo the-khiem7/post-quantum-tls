@@ -1,0 +1,5 @@
+/* Rules of slide 35 only (layout L10: bar card at the left, takeaway panel at the right). */
+#s35 #s35-fig { flex: none; }
+#s35 .s35-x { font-size: 170px; line-height: 170px; font-weight: 800; letter-spacing: -0.05em; color: var(--ink); }
+#s35 .s35-u { font-size: 40px; line-height: 50px; font-weight: 700; margin-top: 4px; }
+#s35 .s35-legend { margin-top: auto; display: flex; flex-direction: column; gap: 10px; }

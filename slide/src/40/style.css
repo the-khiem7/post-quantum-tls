@@ -1,0 +1,9 @@
+/* Rules of slide 40 only (layout L6: signature size ladder). */
+#s40 #s40-m1 .pq-mk-l, #s40 #s40-m1 .pq-mk-d { color: var(--classical); } #s40 #s40-m1 .pq-mk-d { background: var(--classical); }
+#s40 #s40-m2 .pq-mk-l, #s40 #s40-m3 .pq-mk-l, #s40 #s40-m4 .pq-mk-l { color: var(--pq); }
+#s40 #s40-m2 .pq-mk-d, #s40 #s40-m3 .pq-mk-d, #s40 #s40-m4 .pq-mk-d { background: var(--pq); }
+#s40 .pq-mk-l { font-size: 56px; line-height: 64px; }
+#s40 .pq-mk-c { height: 230px; }
+#s40 .s40-bar { position: absolute; left: 0; height: 36px; border-radius: 8px; background: var(--ink); }
+#s40 #s40-m1 .s40-bar { background: var(--classical); } #s40 #s40-m2 .s40-bar, #s40 #s40-m3 .s40-bar, #s40 #s40-m4 .s40-bar { background: var(--pq); }
+#s40 .s40-barl { position: absolute; left: 0; font-size: 26px; line-height: 32px; font-weight: 600; color: var(--muted); }

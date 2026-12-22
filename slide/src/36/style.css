@@ -1,0 +1,5 @@
+/* Rules of slide 36 only (layout L14: proof bars, big number). */
+#s36 .s36-rule { position: absolute; left: 0; width: 1728px; top: 370px; border-top: 2px solid var(--grid); }
+#s36 #s36-big { left: 0; top: 430px; }
+#s36 #s36-unit { left: 520px; top: 450px; }
+#s36 #s36-line { left: 520px; top: 516px; }
