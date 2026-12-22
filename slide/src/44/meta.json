@@ -1,0 +1,12 @@
+{
+  "titleLines": 1,
+  "density": "normal",
+  "footDrop": false,
+  "layout": "L8",
+  "text": "key",
+  "marker": "bar",
+  "opener": false,
+  "form": "F3",
+  "built": true,
+  "keyLines": 2
+}

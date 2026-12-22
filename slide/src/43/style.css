@@ -1,0 +1,5 @@
+/* Rules of slide 43 only. */
+#s43-col { gap: 20px; }
+#s43-labs { gap: 8px; }
+#s43 .amb { display: none; }
+.live #s43 .amb { display: inline; }
