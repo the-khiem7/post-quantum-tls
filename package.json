@@ -1,0 +1,28 @@
+{
+  "name": "post-quantum-tls-deck",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Slide deck: post-quantum TLS (HyperFrames)",
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "gsap": "^3.15.1",
+    "hyperframes": "^0.10.58",
+    "puppeteer-core": "25.19.0"
+  },
+  "scripts": {
+    "derive": "node engine/deck/derive-holds.mjs",
+    "build": "node engine/deck/build.mjs",
+    "check": "hyperframes check slide --json",
+    "present": "hyperframes present slide --port 3104",
+    "audit:timing": "node engine/skill/timing-audit.mjs --deck slide",
+    "audit:layout": "node engine/skill/layout-audit.mjs --deck slide",
+    "walk": "node engine/skill/click-walk.mjs --deck slide",
+    "fit-titles": "node engine/deck/fit-titles.mjs",
+    "snap": "node engine/deck/snap.mjs",
+    "site": "node engine/skill/build-pages.mjs"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
