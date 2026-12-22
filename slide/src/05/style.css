@@ -1,0 +1,9 @@
+/* Rules of slide 05 only. */
+#s05 .s05-card { position: absolute; background: var(--bg); border: 1.5px solid var(--grid); border-radius: 14px; box-sizing: border-box; padding: 24px 28px; }
+#s05 .s05-lab { font-size: 40px; line-height: 50px; font-weight: 700; color: var(--classical); }
+#s05 .s05-sub { margin-top: 6px; font-size: 40px; line-height: 50px; font-weight: 500; color: var(--slate-700); }
+#s05 .s05-gone { position: absolute; left: 28px; bottom: 28px; padding: 2px 22px; border-radius: 999px; background: var(--classical-soft); color: var(--classical); font-size: 40px; line-height: 48px; font-weight: 700; }
+#s05 .pq-takeaway { display: flex; flex-direction: column; justify-content: center; gap: 12px; padding: 0 44px; box-sizing: border-box; }
+#s05 .s05-tk { font-size: 40px; line-height: 52px; font-weight: 500; }
+#s05 .s05-tk b { font-weight: 800; }
+

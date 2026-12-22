@@ -1,0 +1,8 @@
+/* Rules of slide 03 only. */
+#s03 .s03-card { display: flex; align-items: center; gap: 28px; padding: 0 40px; border-width: 3px; border-color: var(--ink); }
+#s03 .s03-n { flex: none; width: 64px; height: 64px; border-radius: 50%; background: var(--ink); color: var(--on-fill); font-size: 40px; line-height: 64px; text-align: center; font-weight: 700; }
+#s03 .s03-t { color: var(--ink); }
+#s03 .s03-sym { border-color: var(--pq); background: var(--pq-soft); }
+#s03 .s03-sym .s03-n { background: var(--pq); }
+#s03 .s03-sym .s03-t { color: var(--pq); }
+#s03 .s03-al { position: absolute; font-size: 40px; line-height: 52px; font-weight: 700; color: var(--ink); }

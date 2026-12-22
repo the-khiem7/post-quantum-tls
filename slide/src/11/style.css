@@ -1,0 +1,5 @@
+/* Rules of slide 11 only. */
+#s11 .s11-row { position: absolute; background: var(--bg); border: 1.5px solid var(--grid); border-radius: 14px; box-sizing: border-box; padding: 18px 28px 0 112px; }
+#s11 .s11-name { position: absolute; left: 112px; top: 20px; font-size: 44px; line-height: 52px; font-weight: 800; }
+#s11 .s11-size { position: absolute; right: 28px; top: 22px; font-size: 40px; line-height: 50px; font-weight: 700; font-variant-numeric: tabular-nums; }
+#s11 .s11-meta { position: absolute; left: 112px; top: 88px; font-size: 40px; line-height: 50px; font-weight: 500; color: var(--slate-700); }

@@ -1,0 +1,5 @@
+/* Rules of slide 09 only. */
+#s09 .s09-t { color: var(--classical); min-height: 104px; }
+#s09 .s09-card .pq-def-m { color: var(--slate-700); margin-top: 10px; }
+#s09 .s09-note { position: absolute; font-size: 48px; line-height: 60px; font-weight: 800; color: var(--ink); }
+

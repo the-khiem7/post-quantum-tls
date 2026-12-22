@@ -1,0 +1,5 @@
+/* Rules of slide 07 only (layout L10: bar card at the left, takeaway panel at the right). */
+#s07 #s07-fig { flex: none; }
+#s07 .s07-x { font-size: 170px; line-height: 170px; font-weight: 800; letter-spacing: -0.05em; color: var(--classical); }
+#s07 .s07-u { font-size: 40px; line-height: 50px; font-weight: 700; margin-top: 4px; }
+#s07 .s07-d { font-size: 26px; line-height: 32px; font-weight: 500; color: var(--muted); margin-top: 8px; }

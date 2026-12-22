@@ -1,0 +1,9 @@
+/* Rules of slide 10 only. */
+#s10 .s10-wrap { position: absolute; inset: 0; padding: 24px 36px; box-sizing: border-box; display: flex; align-items: center; }
+#s10 .s10-t { width: 100%; }
+#s10 .s10-t td { height: 66px; padding: 0 18px; }
+#s10 .s10-t th { padding-bottom: 12px; }
+#s10 .s10-t td.mono { font-variant-numeric: tabular-nums; }
+#s10 .s10-a { font-weight: 700; color: var(--classical); }
+#s10 .s10-band td { height: 60px; background: var(--ink); color: var(--on-fill); font-size: 40px; font-weight: 700; border-bottom: 0; border-radius: 10px; }
+#s10 .s10-q { background: var(--classical-soft); color: var(--classical); font-weight: 600; }
