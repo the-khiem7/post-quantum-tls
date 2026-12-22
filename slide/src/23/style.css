@@ -1,0 +1,5 @@
+/* Rules of slide 23 only (layout L14: the big number beside a small proof bar). */
+#s23 #s23-t19, #s23 #s23-t25 { position: absolute; left: 520px; top: 0; width: 1208px; height: 100%; }
+#s23 .pq-big { left: 0; top: 210px; }
+#s23 .pq-big-u { left: 8px; top: 410px; }
+#s23 .pq-big-l { left: 8px; top: 480px; width: 1180px; }

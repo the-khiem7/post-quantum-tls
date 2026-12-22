@@ -1,0 +1,15 @@
+{
+  "titleLines": 2,
+  "density": "normal",
+  "footDrop": false,
+  "layout": "L5",
+  "text": "key+labels",
+  "marker": "band",
+  "opener": true,
+  "built": true,
+  "keyLines": 2,
+  "marks": [
+    "muted",
+    "attacker"
+  ]
+}

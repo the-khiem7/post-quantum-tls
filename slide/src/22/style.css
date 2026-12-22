@@ -1,0 +1,4 @@
+/* Rules of slide 22 only (layout L10: bar card at the left, takeaway panel at the right). */
+#s22 #s22-fig { flex: none; }
+#s22 .s22-x { font-size: 96px; line-height: 104px; font-weight: 800; letter-spacing: -0.04em; color: var(--pq); }
+#s22 .s22-u { font-size: 56px; line-height: 64px; font-weight: 800; color: var(--pq); margin-top: 4px; }

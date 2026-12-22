@@ -1,0 +1,17 @@
+    <div id="s21-wrap">
+      <table class="pq-mx" id="s21-tab">
+        <colgroup><col style="width:210px"><col style="width:200px"><col style="width:200px"><col style="width:560px"><col style="width:478px"></colgroup>
+        <thead>
+          <tr id="s21-th"><th rowspan="2">Algorithm</th><th class="c" colspan="2">{{lab1}}</th><th rowspan="2">{{lab2}}</th><th class="s21-repc" rowspan="2">{{lab3}}</th></tr>
+          <tr id="s21-th2"><th class="c">Key exchange</th><th class="c">Signature</th></tr>
+        </thead>
+        <tbody>
+          <tr id="s21-r1" class="s21-row"><td class="s21-alg">RSA</td><td class="c"><span class="pq-dot on" style="background:var(--classical)"></span></td><td class="c"><span class="pq-dot on" style="background:var(--classical)"></span></td><td><span class="pq-chip pq-chip-attacker">Factoring</span></td><td class="s21-rep"><span class="pq-chip pq-chip-pq">ML&#8209;DSA</span><span class="pq-chip pq-chip-pq">ML&#8209;KEM</span></td></tr>
+          <tr id="s21-r2" class="s21-row"><td class="s21-alg">ECDH</td><td class="c"><span class="pq-dot on" style="background:var(--classical)"></span></td><td class="c"><span class="pq-dot"></span></td><td><span class="pq-chip pq-chip-attacker">EC discrete log</span></td><td class="s21-rep"><span class="pq-chip pq-chip-pq">ML&#8209;KEM</span></td></tr>
+          <tr id="s21-r3" class="s21-row"><td class="s21-alg">ECDSA</td><td class="c"><span class="pq-dot"></span></td><td class="c"><span class="pq-dot on" style="background:var(--classical)"></span></td><td><span class="pq-chip pq-chip-attacker">EC discrete log</span></td><td class="s21-rep"><span class="pq-chip pq-chip-pq">ML&#8209;DSA</span><span class="pq-chip pq-chip-pq">SLH&#8209;DSA</span></td></tr>
+          <tr id="s21-r4" class="s21-row"><td class="s21-alg">EdDSA</td><td class="c"><span class="pq-dot"></span></td><td class="c"><span class="pq-dot on" style="background:var(--classical)"></span></td><td><span class="pq-chip pq-chip-attacker">EC discrete log</span></td><td class="s21-rep"><span class="pq-chip pq-chip-pq">ML&#8209;DSA</span><span class="pq-chip pq-chip-pq">SLH&#8209;DSA</span></td></tr>
+          <tr id="s21-r5" class="s21-row"><td class="s21-alg">DH</td><td class="c"><span class="pq-dot on" style="background:var(--classical)"></span></td><td class="c"><span class="pq-dot"></span></td><td><span class="pq-chip pq-chip-attacker">Finite&#8209;field discrete log</span></td><td class="s21-rep"><span class="pq-chip pq-chip-pq">ML&#8209;KEM</span></td></tr>
+        </tbody>
+      </table>
+      <div id="s21-src">Sources: Shor 1994; NIST IR 8547</div>
+    </div>

@@ -1,0 +1,11 @@
+/* Rules of slide 21 only. Every selector starts with #s21. */
+#s21 #s21-wrap { position: absolute; inset: 0; padding: 26px 40px 0; }
+#s21 #s21-tab { table-layout: fixed; width: 1648px; }
+#s21 .pq-mx th { font-size: 28px; }
+#s21 #s21-th2 th { border-bottom: 2px solid var(--ink); padding-top: 4px; }
+#s21 #s21-th th { border-bottom: 0; }
+#s21 #s21-th th[rowspan] { border-bottom: 2px solid var(--ink); vertical-align: bottom; }
+#s21 .pq-mx td { height: 98px; }
+#s21 .s21-alg { color: var(--classical); font-weight: 800; }
+#s21 .s21-rep { white-space: nowrap; }
+#s21 #s21-src { position: absolute; left: 40px; bottom: 14px; font-size: 40px; line-height: 48px; color: var(--muted); }

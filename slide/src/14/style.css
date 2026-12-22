@@ -1,0 +1,3 @@
+/* Rules of slide 14 only. */
+#s14 .amb { display: none; }
+.live #s14 .amb { display: inline; }

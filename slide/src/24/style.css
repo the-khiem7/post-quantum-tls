@@ -1,0 +1,7 @@
+/* Rules of slide 24 only (layout L6: rail with three marks). */
+#s24 #s24-m1 .pq-mk-l, #s24 #s24-m1 .pq-mk-d { color: var(--classical); }
+#s24 #s24-m1 .pq-mk-d { background: var(--classical); }
+#s24 #s24-m3 .pq-mk-l { color: var(--attacker); }
+#s24 #s24-m3 .pq-mk-d { background: var(--attacker); }
+#s24 #s24-m2 .pq-mk-d { background: var(--muted); }
+#s24 .pq-rail-line { transform-origin: 0 50%; }

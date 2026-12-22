@@ -1,0 +1,6 @@
+/* Rules of slide 26 only (layout L6, ladder). */
+#s26 #s26-m1 .pq-mk-l, #s26 #s26-m2 .pq-mk-l { color: var(--classical); }
+#s26 #s26-m1 .pq-mk-d, #s26 #s26-m2 .pq-mk-d { background: var(--classical); }
+#s26 #s26-m3 .pq-mk-l { color: var(--pq); }
+#s26 #s26-m3 .pq-mk-d { background: var(--pq); }
+#s26 #s26-src { position: absolute; left: 0; bottom: 0; font-size: 40px; line-height: 48px; color: var(--muted); }

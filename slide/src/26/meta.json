@@ -1,0 +1,17 @@
+{
+  "titleLines": 2,
+  "density": "normal",
+  "footDrop": false,
+  "layout": "L6",
+  "text": "key+labels",
+  "marker": "bar",
+  "opener": false,
+  "form": "F7",
+  "built": true,
+  "keyLines": 2,
+  "marks": [
+    "classical",
+    "classical",
+    "pq"
+  ]
+}
